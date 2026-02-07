@@ -2,8 +2,6 @@
 
 A dynamic, interactive quiz application built with vanilla HTML, CSS, and JavaScript.
 
-🔗 **Play Live:** http://127.0.0.1:5500/quiz-app/index.html
-
 ## ✨ Features
 - **Dynamic Categories:** Fetches trivia categories live from the OpenTDB API.
 - **Custom Avatars:** Choose your player persona (👨‍🚀, 🧙‍♀️, 🕵️‍♂️, etc.).
